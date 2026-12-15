@@ -1,0 +1,5 @@
+{
+ "Faster R-CNN": 0.8,
+ "YOLO11n": 0.25,
+ "DETR": 0.9
+}
