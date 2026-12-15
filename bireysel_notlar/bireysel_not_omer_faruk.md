@@ -1,4 +1,4 @@
-# Bireysel not – Ömer Faruk Ünal - 230212056
+# Bireysel not - Ömer Faruk Ünal - 230212056
 **Seçtiğim deney:** D3 Giriş çözünürlüğü (YOLO resim boyutu 320 / 640 / 1280). Dosya: sonuclar/D3.csv, defter bölüm D3
 
 **Önceki tahminim:** 1280'de küçük nesne recall'u 640'a göre en az 10 puan artacak, süre yaklaşık 3–4 kat uzayacak. 320'de küçük nesneler büyük ölçüde kaçırılacak.
