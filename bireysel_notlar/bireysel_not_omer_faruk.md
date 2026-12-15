@@ -1,0 +1,10 @@
+# Bireysel not – Ömer Faruk Ünal - 230212056
+- **Seçtiğim deney: D3 – Giriş çözünürlüğü (YOLO resim boyutu 320 / 640 / 1280). Dosya:** sonuclar/D3.csv, defter bölüm D3
+* Önceki tahminim (tahminler.md, commit ): Resim boyutu 320'den 1280'e çıkınca küçük nesnelerde recall en az 15 puan artacak, çıkarım süresi ise iki katından fazla uzayacak. 640 ile 1280 arasındaki recall artışı, 320'den 640'a geçişe göre daha küçük kalacak.
+- **Ölçtüğüm sonuç (kontrol kümesi):**
+- Resim boyutu 320: Küçük nesne recall 0,088, genel recall 0,437, örtülü recall 0,325, Precision 0,819 (FP 137, FN 799), mAP@0,5 0,457, medyan hız 14,3 ms/görüntü.
+- Resim boyutu 640: Küçük nesne recall 0,319, genel recall 0,629, örtülü recall 0,529, Precision 0,789 (FP 239, FN 527), mAP@0,5 0,672, medyan hız 31,2 ms/görüntü.
+- Resim boyutu 1280: Küçük nesne recall 0,480, genel recall 0,691, örtülü recall 0,603, Precision 0,671 (FP 481, FN 438), mAP@0,5 0,670, medyan hız 84,1 ms/görüntü.
+- **Tahminin tamamı tuttu:** 320'den 1280'e çıkınca küçük nesne recall'ı 39,2 puan arttı (+23,1 puan 320→640; +16,1 puan 640→1280), medyan çıkarım süresi ise 14,3 ms'den 84,1 ms'ye çıkarak yaklaşık 5,9 kat uzadı.
+- **Açıklama:** Resim boyutu 320'ye düştüğünde küçük nesneler birkaç piksele sıkıştığı için modelin öznitelik haritalarında kayboluyor; bu nedenle küçük nesne recall'ı 0,088'e kadar düşüyor ve 799 nesne kaçırılıyor. Resim boyutu 1280 yapıldığında detaylar korunduğu için küçük nesnelerde recall 0,480'e, genel recall 0,691'e çıkıyor; ancak işlenen piksel sayısı arttıkça medyan süre 84,1 ms'ye fırlıyor. Ayrıca 1280 boyutunda yanlış pozitif (FP) sayısı 640'a göre iki katına çıkıp (239 → 481) Precision'ı 11,8 puan düşürdüğü için mAP@0,5 artmayıp 0,670'te kaldı. Hem mAP@0,5 (0,672) hem de hız (31,2 ms) açısından en dengeli ayar resim boyutu 640 oldu.
+- **Sonraki kontrol:** 640 ile 1280 arasındaki hız–recall dengesini daha net görmek için ara değer olarak resim boyutu 960'ı denerdim. Ayrıca resim boyutu 1280'de iki katına çıkan FP'lerin (481) arka plandaki gürültüden mi yoksa büyük nesnelerin parçalanarak tekrar tespit edilmesinden mi kaynaklandığını kontrol ederdim.
