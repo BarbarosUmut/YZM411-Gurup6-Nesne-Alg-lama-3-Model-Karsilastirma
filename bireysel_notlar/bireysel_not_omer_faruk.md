@@ -5,11 +5,11 @@
 
 **Ölçtüğüm sonuç (kontrol kümesi):**
 
--Resim boyutu 320: Küçük nesne recall 0,088, genel recall 0,437, örtülü recall 0,325, Precision 0,819 (FP 137, FN 799), mAP@0,5 0,457, medyan hız 17,3 ms/görüntü.
+- Resim boyutu 320: Küçük nesne recall 0,088, genel recall 0,437, örtülü recall 0,325, Precision 0,819 (FP 137, FN 799), mAP@0,5 0,457, medyan hız 17,3 ms/görüntü.
 
--Resim boyutu 640: Küçük nesne recall 0,319, genel recall 0,629, örtülü recall 0,529, Precision 0,789 (FP 239, FN 527), mAP@0,5 0,672, medyan hız 17,2 ms/görüntü.
+- Resim boyutu 640: Küçük nesne recall 0,319, genel recall 0,629, örtülü recall 0,529, Precision 0,789 (FP 239, FN 527), mAP@0,5 0,672, medyan hız 17,2 ms/görüntü.
 
--Resim boyutu 1280: Küçük nesne recall 0,480, genel recall 0,691, örtülü recall 0,603, Precision 0,671 (FP 481, FN 438), mAP@0,5 0,670, medyan hız 20,8 ms/görüntü.
+- Resim boyutu 1280: Küçük nesne recall 0,480, genel recall 0,691, örtülü recall 0,603, Precision 0,671 (FP 481, FN 438), mAP@0,5 0,670, medyan hız 20,8 ms/görüntü.
 
 **Tahmin kısmen tuttu:** 1280'de küçük nesne recall'ı 640'a göre 16,1 puan artarak (0,319 → 0,480) "en az 10 puan" beklentisini karşıladı ve 320'de küçük nesneler büyük ölçüde kaçırıldı (recall 0,088). Ancak 640'tan 1280'e geçerken medyan çıkarım süresi 17,2 ms'den 20,8 ms'ye çıkarak yalnızca yaklaşık 1,2 kat uzadı; dolayısıyla "yaklaşık 3–4 kat uzayacak" tahmini tutmadı.
 
