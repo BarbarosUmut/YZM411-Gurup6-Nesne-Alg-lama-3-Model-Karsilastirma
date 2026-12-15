@@ -3,8 +3,8 @@
 Bu dosya hiçbir sonuç incelenmeden, analiz kodu çalıştırılmadan önce yazıldı.
 | Deney | Tahmin  |
 |---|---|
-| D1 – Skor eşiği 0,3/0,5/0,7 | 0,3'ten 0,7'ye çıkınca recall 15 puandan fazla düşecek, precision 10 puandan fazla artacak. |
-| D2 – IoU 0,3/0,5/0,7 | IoU 0,7'de AP belirgin düşecek (≥15 puan), 0,3 ile 0,5 arası fark küçük kalacak. En çok düşen sınıf bicycle olacak. |
+| D1 – Skor eşiği 0,3/0,5/0,7 (Emiralp BOYUNAGA) | 0,3'ten 0,7'ye çıkınca recall 15 puandan fazla düşecek, precision 10 puandan fazla artacak. |
+| D2 – IoU 0,3/0,5/0,7 (Emiralp BOYUNAGA) | IoU 0,7'de AP belirgin düşecek (≥15 puan), 0,3 ile 0,5 arası fark küçük kalacak. En çok düşen sınıf bicycle olacak. |
 | D3 – YOLO imgsz 320/640/1280 | 1280'de küçük nesne recall'u 640'a göre en az 10 puan artacak, süre yaklaşık 3-4 kat uzayacak. 320'de küçük nesneler büyük ölçüde kaçırılacak. |
 | D4 – YOLO n/s/m (Umut Barbaros BABAHAN) | AP n→s→m sırasıyla artacak (n→m arası 8-12 puan); süre m'de n'nin 4-5 katı olacak. |
 | D5 – FRCNN NMS 0,3/0,5/0,7 | NMS eşiği 0,7'ye çıkınca FP sayısı artacak, örtülü kişilerde recall biraz yükselecek. 0,3'te birbirine yakın kişiler bastırılıp recall düşecek. |
