@@ -18,4 +18,4 @@ YZM411 Bilgisayarlı Görü, 12. hafta. Faster R-CNN, YOLO11 ve DETR, COCO 2017 
 
 **Cihaz:** Kod önce GPU'yu dener, GPU yoksa ya da çalışmıyorsa CPU ile devam eder. `CIHAZ=cpu` ortam değişkeni CPU'ya zorlar.
 
-**Python sürümü:** `src/sonuc_tablosu.py` Python 3.12 ister. Colab'da çalışır, eski sürümde hata verir.
+**Python sürümü:** `src/sonuc_tablosu.py` Python 3.12 ister. Colab'da çalışır, eski sürümde hata verir. 
