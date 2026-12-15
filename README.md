@@ -6,7 +6,7 @@ YZM411 Bilgisayarlı Görü, 12. hafta. Faster R-CNN, YOLO11 ve DETR, COCO 2017 
 | `grup6_colab.ipynb` | Google Colab için tek başına çalışan defter: veriyi ve ağırlıkları kendisi indirir, önce GPU'yu dener, yoksa CPU ile devam eder |
 | `RAPOR.md` | Rapor |
 | `sonuclar/sonuc_tablosu.md` / `.csv` | Ortak kural 7 biçiminde sonuç tablosu |
-| `tahminler.md` | Deney öncesi tahminler (ayrı commit) |
+| `tahminler.md` | Deney öncesi tahminler |
 | `VERI_VE_LISANS.md` | Veri, model sürümleri, lisanslar, indirme adımı |
 | `YAPAY_ZEKA_BEYANI.md` | Yapay zekâ beyanı ve şeffaflık raporu |
 | `bireysel_notlar/` | Her üyenin yarım sayfalık notu |
