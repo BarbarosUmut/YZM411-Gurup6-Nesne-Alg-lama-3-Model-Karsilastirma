@@ -1,5 +1,5 @@
 # Bireysel not – Ömer Faruk Ünal - 230212056
-- **Seçtiğim deney: D3 – Giriş çözünürlüğü (YOLO resim boyutu 320 / 640 / 1280). Dosya:** sonuclar/D3.csv, defter bölüm D3
+- **Seçtiğim deney: D3 Giriş çözünürlüğü (YOLO resim boyutu 320 / 640 / 1280). Dosya:** sonuclar/D3.csv, defter bölüm D3
 * Önceki tahminim (tahminler.md, commit ): Resim boyutu 320'den 1280'e çıkınca küçük nesnelerde recall en az 15 puan artacak, çıkarım süresi ise iki katından fazla uzayacak. 640 ile 1280 arasındaki recall artışı, 320'den 640'a geçişe göre daha küçük kalacak.
 - **Ölçtüğüm sonuç (kontrol kümesi):**
 - Resim boyutu 320: Küçük nesne recall 0,088, genel recall 0,437, örtülü recall 0,325, Precision 0,819 (FP 137, FN 799), mAP@0,5 0,457, medyan hız 14,3 ms/görüntü.
