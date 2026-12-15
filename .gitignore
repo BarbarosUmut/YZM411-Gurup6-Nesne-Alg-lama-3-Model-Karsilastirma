@@ -1,0 +1,7 @@
+goruntuler/
+agirlik/
+annotations/
+*.pt
+*.pth
+sonuclar/hata_ornekleri/*.png
+__pycache__/
