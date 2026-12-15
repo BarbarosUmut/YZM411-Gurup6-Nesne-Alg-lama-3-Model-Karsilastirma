@@ -1,4 +1,4 @@
-# Bireysel not – <Umut Barbaros BABAHAN>
+# Bireysel not – Umut Barbaros BABAHAN
 - **Seçtiğim deney:** D4 – YOLO11 model boyutu n / s / m, imgsz 640, eşik 0,25 (dosya: `sonuclar/D4.csv`, defter bölüm 10)
 - **Önceki tahminim (tahminler.md, commit <hash>):** AP n→s→m sırasıyla artacak, n→m arası 8–12 puan olacak; süre m'de n'nin 4–5 katı olacak.
 - **Ölçtüğüm sonuç:** mAP@0,5 n 0,672 → s 0,723 → m 0,745 (n→m +7,3 puan; n→s +5,1, s→m yalnız +2,2). Süre (Colab T4 GPU, 50 görüntü medyanı) 18,8 → 12,6 → 22,1 ms, yani m, n'nin yalnız 1,2 katı. AP sıralaması tuttu, ama AP artışı tahminin alt sınırının biraz altında kaldı ve süre tahmini hiç tutmadı: **tahmin büyük ölçüde tutmadı (yalnız sıralama tuttu)**. Kazancın çoğu recall'dan geldi (0,629 → 0,716, FN 527 → 403); precision neredeyse sabit (0,789 → 0,803), FP 239/258/250. Küçük nesne recall'u 0,319 → 0,440, örtülü recall 0,529 → 0,637 oldu.
